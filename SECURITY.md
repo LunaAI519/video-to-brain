@@ -16,7 +16,7 @@ If you discover a security vulnerability in video-to-brain, please report it res
 
 **Please do NOT open a public GitHub issue for security vulnerabilities.**
 
-Instead, send an email to: **LunaAI519@users.noreply.github.com**
+Instead, use GitHub's [private vulnerability reporting](https://github.com/LunaAI519/video-to-brain/security/advisories/new)
 
 Include:
 - A description of the vulnerability

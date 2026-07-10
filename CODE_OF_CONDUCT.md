@@ -60,7 +60,7 @@ representative at an online or offline event.
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-**LunaAI519@users.noreply.github.com**.
+the maintainer via GitHub ([@LunaAI519](https://github.com/LunaAI519)).
 
 All complaints will be reviewed and investigated promptly and fairly.
 
