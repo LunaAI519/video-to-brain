@@ -409,6 +409,7 @@ AI handles the how. You decide the what.
 ## 🔗 Related
 
 - Sister project: [xsub](https://github.com/LunaAI519/xsub), a browser extension that adds Chinese subtitles to X/Twitter videos
+- Claude Code skill: [motion-skill](https://github.com/LunaAI519/motion-skill), one reference image to a retro-collage animated video
 - Author: [imluna.ai](https://imluna.ai)
 
 ---

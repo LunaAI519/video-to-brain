@@ -409,6 +409,7 @@ AI 负责怎么做。你负责做什么。
 ## 🔗 相关链接
 
 - 姊妹项目：[xsub](https://github.com/LunaAI519/xsub)，给 X/Twitter 视频加中文字幕的浏览器扩展
+- Claude Code skill：[motion-skill](https://github.com/LunaAI519/motion-skill)，一张参考图生成复古剪贴报风格动画
 - 作者主页：[imluna.ai](https://imluna.ai)
 
 ---
