@@ -51,9 +51,12 @@ def _load_credentials(env_path: str = None) -> tuple[int, str, str] | None:
 
 def is_available(env_path: str = None) -> bool:
     """Check if Pyrogram is importable and credentials are configured."""
-    try:
-        import pyrogram  # noqa: F401
-    except ImportError:
+    # Use find_spec instead of importing: pyrogram calls
+    # asyncio.get_event_loop() at import time, which raises RuntimeError
+    # when there is no current event loop (e.g. outside async contexts).
+    import importlib.util
+
+    if importlib.util.find_spec("pyrogram") is None:
         return False
     return _load_credentials(env_path) is not None
 

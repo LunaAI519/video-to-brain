@@ -3,12 +3,10 @@
 > **🌐 [English](README_EN.md)** | **中文**
 
 [![Tests](https://github.com/LunaAI519/video-to-brain/actions/workflows/test.yml/badge.svg)](https://github.com/LunaAI519/video-to-brain/actions/workflows/test.yml)
-[![codecov](https://codecov.io/gh/LunaAI519/video-to-brain/branch/main/graph/badge.svg)](https://codecov.io/gh/LunaAI519/video-to-brain)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![GitHub release](https://img.shields.io/github/v/release/LunaAI519/video-to-brain)](https://github.com/LunaAI519/video-to-brain/releases)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/LunaAI519/video-to-brain#-docker-一键部署推荐)
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template/video-to-brain?referralCode=LunaAI519)
 [![Twitter Follow](https://img.shields.io/twitter/follow/LunaAI519?style=social)](https://twitter.com/LunaAI519)
 
 **手机发视频，AI 帮你做笔记。**
@@ -31,6 +29,12 @@
   <em>真实效果：发 135MB 视频 → 3分钟后收到 AI 笔记，自动存入 Obsidian</em>
 </p>
 
+<p align="center">
+  <img src="docs/demo/demo.svg" alt="工作流程动画演示" width="400">
+  <br>
+  <em>完整流程：发视频 → 转录 → AI 分析 → 笔记存入 Obsidian</em>
+</p>
+
 **📸 看看生成的笔记长什么样：** [学习笔记示例](docs/demo/sample-note-study.md) · [内容素材示例](docs/demo/sample-note-content.md)
 
 ---
@@ -46,7 +50,7 @@
 
 **用了之后：**
 ```
-看到好视频 → 转发给机器人 → 30秒后收到：
+看到好视频 → 转发给机器人 → 几分钟后收到：
   ✅ 一句话总结
   ✅ 5个核心要点
   ✅ 金句摘录
@@ -334,17 +338,6 @@ video-to-brain/
 
 ---
 
-## 🤖 配合 Hermes 使用
-
-这个项目最初是为 [Hermes](https://github.com/hermes-ai/hermes-agent) AI 助手开发的视频处理模块。
-
-如果你在用 Hermes，这个功能已经内置：
-1. 在 Telegram 上给 Hermes 发视频
-2. 说"帮我转成笔记"
-3. 自动转录 + AI分析 + 存入 Obsidian
-
----
-
 ## 🙋 FAQ
 
 **Q: 我不会写代码，能用吗？**
@@ -410,6 +403,13 @@ AI 负责怎么做。你负责做什么。
 ⭐ 如果觉得有用，给个 Star 吧！
 
 [![Twitter Follow](https://img.shields.io/twitter/follow/LunaAI519?style=social)](https://twitter.com/LunaAI519)
+
+---
+
+## 🔗 相关链接
+
+- 姊妹项目：[xsub](https://github.com/LunaAI519/xsub)，给 X/Twitter 视频加中文字幕的浏览器扩展
+- 作者主页：[imluna.ai](https://imluna.ai)
 
 ---
 

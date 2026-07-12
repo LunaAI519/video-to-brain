@@ -61,8 +61,8 @@ class TestIsAvailable:
     """Tests for is_available()."""
 
     @patch("src.large_download._load_credentials", return_value=(123, "hash", "token"))
-    @patch.dict("sys.modules", {"pyrogram": MagicMock()})
-    def test_available_with_pyrogram(self, mock_creds):
+    @patch("importlib.util.find_spec", return_value=MagicMock())
+    def test_available_with_pyrogram(self, mock_spec, mock_creds):
         result = is_available()
         assert result is True
 

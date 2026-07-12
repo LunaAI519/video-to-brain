@@ -3,12 +3,10 @@
 > **🌐 English** | **[中文](README.md)**
 
 [![Tests](https://github.com/LunaAI519/video-to-brain/actions/workflows/test.yml/badge.svg)](https://github.com/LunaAI519/video-to-brain/actions/workflows/test.yml)
-[![codecov](https://codecov.io/gh/LunaAI519/video-to-brain/branch/main/graph/badge.svg)](https://codecov.io/gh/LunaAI519/video-to-brain)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![GitHub release](https://img.shields.io/github/v/release/LunaAI519/video-to-brain)](https://github.com/LunaAI519/video-to-brain/releases)
 [![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/LunaAI519/video-to-brain#-docker-one-click-deploy)
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/template/video-to-brain?referralCode=LunaAI519)
 [![Twitter Follow](https://img.shields.io/twitter/follow/LunaAI519?style=social)](https://twitter.com/LunaAI519)
 
 **Send a video on your phone. AI takes notes for you.**
@@ -31,6 +29,12 @@ Not just transcription — real notes with key takeaways, quotes, action items, 
   <em>Real demo: send a 135MB video → 3 min later get AI-powered notes, auto-saved to Obsidian</em>
 </p>
 
+<p align="center">
+  <img src="docs/demo/demo.svg" alt="Animated workflow demo" width="400">
+  <br>
+  <em>Full flow: send video → transcribe → AI analysis → note saved to Obsidian</em>
+</p>
+
 **📸 See what the notes look like:** [Study note example](docs/demo/sample-note-study.md) · [Content note example](docs/demo/sample-note-content.md)
 
 ---
@@ -46,7 +50,7 @@ See a great video → "I'll take notes later" → Forget → Never find it again
 
 **With video-to-brain:**
 ```
-See a great video → Forward to bot → 30 seconds later:
+See a great video → Forward to bot → A few minutes later:
   ✅ One-line summary
   ✅ 5 key takeaways
   ✅ Notable quotes
@@ -334,17 +338,6 @@ video-to-brain/
 
 ---
 
-## 🤖 Works with Hermes
-
-This project was originally built as a video processing module for [Hermes](https://github.com/hermes-ai/hermes-agent) AI assistant.
-
-If you're using Hermes, this feature is built in:
-1. Send a video to Hermes on Telegram
-2. Say "turn this into notes"
-3. Auto-transcribe + AI analysis + saved to Obsidian
-
----
-
 ## 🙋 FAQ
 
 **Q: I can't code. Can I use this?**
@@ -410,6 +403,13 @@ AI handles the how. You decide the what.
 ⭐ If this is useful, give it a Star!
 
 [![Twitter Follow](https://img.shields.io/twitter/follow/LunaAI519?style=social)](https://twitter.com/LunaAI519)
+
+---
+
+## 🔗 Related
+
+- Sister project: [xsub](https://github.com/LunaAI519/xsub), a browser extension that adds Chinese subtitles to X/Twitter videos
+- Author: [imluna.ai](https://imluna.ai)
 
 ---
 
