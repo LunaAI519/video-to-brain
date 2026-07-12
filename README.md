@@ -414,12 +414,3 @@ AI 负责怎么做。你负责做什么。
 
 ---
 
-## 📈 Star History
-
-<a href="https://star-history.com/#LunaAI519/video-to-brain&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=LunaAI519/video-to-brain&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=LunaAI519/video-to-brain&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=LunaAI519/video-to-brain&type=Date" />
- </picture>
-</a>
